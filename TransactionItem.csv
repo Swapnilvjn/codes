@@ -1,0 +1,4 @@
+_id,categoryId,credit,dayId,debit,hourOfDay,lat,lng,merchantId,monthId,note,scheduleId,subCategoryId,tags,timestamp,type,visible,week,yearId,accountId,changes,id,lastModified,needsSync,revision
+1,,0,2026186,10000,22,0.0,0.0,,202606,,,,,1783271690563,2,0,0,2026,3cb67261-0b3a-4e51-b6c3-1639872d894c,note#visible#dayId#hourOfDay#type#debit#credit#monthId#timestamp#yearId,5533f683-1a1f-4ae6-b487-893d7833348d,1783271690563,1,0
+2,,0,2026182,10000,0,0.0,0.0,,0,,c5583157-d5bb-4e8e-8f67-61bd867c4875,,,1782844200000,0,1,0,0,3cb67261-0b3a-4e51-b6c3-1639872d894c,note#visible#merchantId#dayId#subCategoryId#credit#debit#scheduleId#categoryId#timestamp#tags,c116e534-3789-4d56-9a1f-77b3eeb98e96,0,1,0
+3,,0,2026186,2000,23,0.0,0.0,,202606,,,,,1783275543929,0,1,0,2026,3cb67261-0b3a-4e51-b6c3-1639872d894c,note#visible#dayId#hourOfDay#type#debit#credit#monthId#timestamp#yearId,7ebbf4b1-2d2a-423d-919d-5dca336c0d34,1783275543929,1,0
